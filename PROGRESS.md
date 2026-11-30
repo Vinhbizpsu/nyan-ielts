@@ -13,3 +13,9 @@
 Thêm Academic Task 1 và General Training Task 1 với đề nguyên bản, hướng dẫn tự đánh giá phù hợp từng dạng, và bản nháp lưu riêng theo chương trình và tác vụ. Giữ nguyên khóa lưu hiện tại của Task 2 để người học tiếp tục mở được bài đã lưu. Kiểm tra chuyển tác vụ, tải lại trang và chuyển hồ sơ trước khi đưa lên website.
 
 Chưa cấu hình dịch vụ AI hoặc dịch vụ trả phí.
+
+## Checkpoint 2: Writing Task 1
+
+Commit 0de3975 thêm đề bảng số liệu Academic và đề viết thư General Training, chỉ dẫn tự đánh giá và đếm từ. Task 1 có khóa bản nháp riêng. Task 2 giữ khóa cũ. Chuyển tác vụ có xác nhận khi bản nháp thay đổi chưa lưu.
+
+Đã kiểm tra cú pháp và thử logic chuyển tác vụ, đếm từ và mở lại bản nháp qua mô phỏng DOM cho cả hai chương trình. Chưa xác minh tương tác trình duyệt hoặc bản phát hành GitHub Pages. Chưa tích hợp AI.
