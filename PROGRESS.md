@@ -19,3 +19,7 @@ Chưa cấu hình dịch vụ AI hoặc dịch vụ trả phí.
 Commit 0de3975 thêm đề bảng số liệu Academic và đề viết thư General Training, chỉ dẫn tự đánh giá và đếm từ. Task 1 có khóa bản nháp riêng. Task 2 giữ khóa cũ. Chuyển tác vụ có xác nhận khi bản nháp thay đổi chưa lưu.
 
 Đã kiểm tra cú pháp và thử logic chuyển tác vụ, đếm từ và mở lại bản nháp qua mô phỏng DOM cho cả hai chương trình. Chưa xác minh tương tác trình duyệt hoặc bản phát hành GitHub Pages. Chưa tích hợp AI.
+
+## Checkpoint 3: Preview 0.2
+
+Commit d9f3687 protects unsaved Writing changes during in-app navigation and releases microphone input from stale Speaking sessions. Adds Writing table styling, visible keyboard focus and official Writing references. Storage key and existing draft keys remain in place.
